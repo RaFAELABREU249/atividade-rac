@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia Técnico: Extensões e Segurança</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .hero-bg { background: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.85)), url('https://images.unsplash.com/photo-1558489020-004a3946c539?auto=format&fit=crop&q=80&w=1000'); background-size: cover; background-position: center; }
+        .vertical-photo { aspect-ratio: 9 / 16; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans leading-relaxed">
+
+    <header class="hero-bg h-64 md:h-96 flex items-center justify-center text-center text-white p-6 shadow-2xl">
+        <div class="max-w-3xl">
+            <h1 class="text-3xl md:text-5xl font-extrabold mb-4 tracking-tight">Guia de Segurança: Extensões Elétricas</h1>
+            <p class="text-lg md:text-xl text-slate-300">Entenda as normas NBR-5410, o padrão de cores e os riscos reais do uso inadequado.</p>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-12">
+        
+        <section class="mb-20">
+            <div class="flex flex-col items-center mb-8">
+                <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-widest mb-2">Galeria do Projeto</span>
+                <h2 class="text-2xl font-bold text-slate-800">Registros Fotográficos</h2>
+            </div>
+            <div class="grid grid-cols-2 gap-6 max-w-lg mx-auto">
+                <div class="vertical-photo rounded-3xl border-2 border-slate-300 overflow-hidden hover:border-blue-500 transition-colors">
+    <img src="foto1.jpg" class="w-full h-full object-cover">
+</div>
+                <div class="vertical-photo rounded-3xl border-2 border-slate-300 overflow-hidden hover:border-blue-500 transition-colors">
+    <img src="foto2.jpg" class="w-full h-full object-cover">
+</div>
+            </div>
+        </section>
+
+        <section class="bg-white rounded-3xl shadow-xl overflow-hidden mb-16 border border-slate-100">
+            <div class="p-8 md:p-12">
+                <h2 class="text-3xl font-bold text-slate-900 mb-6">O que significam as cores dos fios e cabos?</h2>
+                <p class="text-slate-600 mb-8 max-w-3xl text-lg">
+                    As cores padrão da fiação elétrica são definidas pela <strong>NBR-5410</strong> e servem para identificar a função de cada condutor (neutro, fase ou terra). Seguir este padrão é vital para a segurança de futuras manutenções.
+                </p>
+                
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="p-6 rounded-2xl bg-blue-50 border-t-8 border-blue-400 shadow-sm">
+                        <div class="w-12 h-12 bg-blue-500 rounded-full mb-4 shadow-lg"></div>
+                        <h3 class="font-bold text-xl mb-2 text-blue-900">Azul Claro</h3>
+                        <p class="text-sm text-blue-800 opacity-80 font-semibold mb-2">Condutores Neutros</p>
+                        <p class="text-sm text-slate-600">Usados para criar a diferença de potencial que faz a corrente elétrica fluir.</p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-rose-50 border-t-8 border-rose-500 shadow-sm">
+                        <div class="w-12 h-12 bg-rose-600 rounded-full mb-4 shadow-lg"></div>
+                        <h3 class="font-bold text-xl mb-2 text-rose-900">Vermelho, Preto ou Marrom</h3>
+                        <p class="text-sm text-rose-800 opacity-80 font-semibold mb-2">Condutores Fase</p>
+                        <p class="text-sm text-slate-600">Fios e cabos elétricos com carga, onde passam as tensões de 127V ou 220V.</p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-emerald-50 border-t-8 border-emerald-500 shadow-sm">
+                        <div class="w-12 h-12 bg-emerald-500 rounded-full mb-4 shadow-lg flex items-center justify-center">
+                            <div class="w-12 h-4 bg-yellow-400"></div>
+                        </div>
+                        <h3 class="font-bold text-xl mb-2 text-emerald-900">Verde ou Verde/Amarelo</h3>
+                        <p class="text-sm text-emerald-800 opacity-80 font-semibold mb-2">Condutores de Proteção</p>
+                        <p class="text-sm text-slate-600">O famoso "fio terra", essencial para desviar sobrecargas e evitar choques.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="grid lg:grid-cols-2 gap-12 mb-16">
+            
+            <div class="space-y-8">
+                <div>
+                    <h2 class="text-3xl font-bold text-slate-900 mb-4">Riscos na Confecção e Uso</h2>
+                    <p class="text-slate-600">Utilizar um cabo de <strong>2,5 mm²</strong> com plugues de <strong>10A</strong> cria um cenário de risco oculto: a capacidade do cabo induz o usuário ao erro.</p>
+                </div>
+
+                <div class="bg-amber-50 border-l-8 border-amber-500 p-6 rounded-r-2xl shadow-sm">
+                    <h3 class="font-bold text-amber-900 text-lg mb-2 underline italic">O Perigo do "Elo Mais Fraco"</h3>
+                    <p class="text-amber-800 text-sm leading-relaxed">
+                        Embora o cabo de 2,5 mm² suporte até 21A, os plugues de 10A são o limite do sistema. Se a carga exceder 10A, os plugues superaquecem antes do cabo, causando deformação do plástico e risco de incêndio sem que o disjuntor do cabo atue.
+                    </p>
+                </div>
+
+                <div class="space-y-4">
+                    <h4 class="font-bold text-slate-800 uppercase text-xs tracking-widest">Principais Pontos de Atenção</h4>
+                    <ul class="grid sm:grid-cols-2 gap-4 text-sm">
+                        <li class="bg-white p-4 rounded-lg shadow-sm border border-slate-100 flex items-start">
+                            <span class="text-red-500 mr-2">●</span> <strong>Mau Contato:</strong> Conexões frouxas geram pontos de calor extremo.
+                        </li>
+                        <li class="bg-white p-4 rounded-lg shadow-sm border border-slate-100 flex items-start">
+                            <span class="text-red-500 mr-2">●</span> <strong>Indução:</strong> Deixar a extensão enrolada impede a dissipação de calor.
+                        </li>
+                        <li class="bg-white p-4 rounded-lg shadow-sm border border-slate-100 flex items-start">
+                            <span class="text-red-500 mr-2">●</span> <strong>Umidade:</strong> Uso em locais externos sem proteção específica.
+                        </li>
+                        <li class="bg-white p-4 rounded-lg shadow-sm border border-slate-100 flex items-start">
+                            <span class="text-red-500 mr-2">●</span> <strong>Qualidade:</strong> Componentes sem certificação podem falhar abaixo da carga nominal.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="bg-slate-900 text-slate-100 p-8 md:p-12 rounded-3xl shadow-2xl">
+                <h2 class="text-2xl font-bold mb-8 text-blue-400">Recomendações de Segurança</h2>
+                <ul class="space-y-6">
+                    <li class="flex gap-4">
+                        <div class="bg-blue-500/20 text-blue-400 p-2 rounded-lg h-fit font-bold italic">01</div>
+                        <div>
+                            <p class="font-bold text-lg">Respeite a Corrente Nominal</p>
+                            <p class="text-slate-400 text-sm">Nunca ultrapasse a soma de 10A nos equipamentos conectados, independentemente da grossura do cabo.</p>
+                        </div>
+                    </li>
+                    <li class="flex gap-4">
+                        <div class="bg-blue-500/20 text-blue-400 p-2 rounded-lg h-fit font-bold italic">02</div>
+                        <div>
+                            <p class="font-bold text-lg">Desenrole Completamente</p>
+                            <p class="text-slate-400 text-sm">Sempre estenda o cabo por inteiro para evitar o superaquecimento por indução.</p>
+                        </div>
+                    </li>
+                    <li class="flex gap-4">
+                        <div class="bg-blue-500/20 text-blue-400 p-2 rounded-lg h-fit font-bold italic">03</div>
+                        <div>
+                            <p class="font-bold text-lg">Aterramento Funcional</p>
+                            <p class="text-slate-400 text-sm">Verifique se a tomada da parede possui aterramento real para que o pino 2P+T cumpra sua função.</p>
+                        </div>
+                    </li>
+                    <li class="flex gap-4">
+                        <div class="bg-blue-500/20 text-blue-400 p-2 rounded-lg h-fit font-bold italic">04</div>
+                        <div>
+                            <p class="font-bold text-lg">Montagem de Qualidade</p>
+                            <p class="text-slate-400 text-sm">Utilize componentes certificados e garanta que os fios estejam firmemente fixados nos terminais.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-slate-200 py-12 px-6 text-center">
+        <div class="max-w-4xl mx-auto border-t border-slate-300 pt-8">
+            <p class="text-slate-500 font-bold mb-2">SEGURANÇA EM PRIMEIRO LUGAR</p>
+            <p class="text-slate-400 text-sm">Conteúdo baseado nas normas técnicas NBR-5410. © 2026 Manual Técnico de Instalações.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
